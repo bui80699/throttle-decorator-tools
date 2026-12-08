@@ -1,6 +1,6 @@
 {
   "name": "throttle-decorator-tools",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Limits a function to one call per interval, running only the last trailing call.",
   "type": "module",
   "main": "src/index.js",
